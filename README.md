@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I am Devanshu Bhargava! 👋
 
-<!--
-**deva-ogg/deva-ogg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- 🎓 B.Tech CSE student at K.R. Mangalam University, Gurugram (Batch 2026–2030)
+- 🌱 Currently learning Linux shell scripting, Git/GitHub workflows, and Python
+- 💡 Interested in YOUR_SPECIALISATION
+- 🎯 Working toward becoming a skilled software developer and building practical projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Languages | Python (Beginner), Bash / Shell Scripting |
+| Tools | Git, GitHub, VS Code, Linux Terminal, Postman |
+| Concepts | File Systems, Process Management, REST APIs, Markdown |
+
+
+## Currently Working On
+
+- Semester 1 lab projects
+- Improving my Python and Linux skills
+- Building daily problem-solving habits
+- Learning professional Git and GitHub workflows
+
+## Connect With Me
+
+- LinkedIn: [View my LinkedIn profile](https://www.linkedin.com/in/devanshubhargava-/)
