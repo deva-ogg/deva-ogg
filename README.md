@@ -2,27 +2,33 @@
 
 ## About Me
 
-- 🎓 B.Tech CSE student at K.R. Mangalam University, Gurugram (Batch 2026–2030)
-- 🌱 Currently learning Linux shell scripting, Git/GitHub workflows, and Python
-- 💡 Interested in YOUR_SPECIALISATION
-- 🎯 Working toward becoming a skilled software developer and building practical projects
+- 🎓 B.Tech CSE (AI & ML) student at K.R. Mangalam University, Gurugram (Batch 2024–2028)
+- 🌱 Currently learning Linux shell scripting, Git/GitHub workflows, Python, and REST APIs
+- 💡 Interested in Artificial Intelligence, Machine Learning, and practical software development
+- 🎯 Working toward building useful AI-enabled applications and becoming internship-ready
 
 ## Technical Skills
 
 | Category | Technologies |
 |---|---|
 | Languages | Python (Beginner), Bash / Shell Scripting |
-| Tools | Git, GitHub, VS Code, Linux Terminal, Postman |
-| Concepts | File Systems, Process Management, REST APIs, Markdown |
+| Tools | Git, GitHub, VS Code, Linux Terminal, curl, jq, Postman |
+| Concepts | File Systems, Process Management, REST APIs, JSON, Markdown |
+| Web | HTML, CSS, GitHub Pages |
 
+## Featured Projects
+
+- [DeveloperPortfolio](https://github.com/deva-ogg/DeveloperPortfolio) — Linux system documentation, tested Bash scripts, REST API analysis, resume, roadmap, screenshots, and a GitHub Pages website.
+- [CSE103 Lab](https://github.com/deva-ogg/cse-103-lab-Lab3) — Git workflows, Linux shell scripting, API interaction, and Markdown documentation.
 
 ## Currently Working On
 
-- Semester 1 lab projects
-- Improving my Python and Linux skills
-- Building daily problem-solving habits
+- Strengthening Python and Linux fundamentals
+- Building consistent problem-solving habits
 - Learning professional Git and GitHub workflows
+- Following a six-semester AI/ML learning roadmap
 
 ## Connect With Me
 
-- LinkedIn: [View my LinkedIn profile](https://www.linkedin.com/in/devanshubhargava-/)
+- [Developer Portfolio Website](https://deva-ogg.github.io/DeveloperPortfolio/)
+- [LinkedIn](https://www.linkedin.com/in/devanshubhargava-/)
